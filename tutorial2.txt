@@ -1,1 +1,6 @@
-tutorial2 on python
+def is_palindrome(val):
+ s=str(val)
+ return s==s[::-1]
+
+#examples
+print(is_palindrome('madam')
